@@ -1,0 +1,6 @@
+# Core libraries commonly used in the MLOps / ML pipeline.
+# Add/remove/upgrade these as you follow the Coursera specialization instructions.
+numpy
+pandas
+scikit-learn
+jupyter
